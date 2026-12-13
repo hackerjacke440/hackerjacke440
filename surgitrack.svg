@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 292" width="600" height="292" role="img" aria-label="SurgiTrack AI. Surgical data and medical computer vision. Status: EXPLORATION">
+<defs><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#0E1C27"/></pattern></defs>
+<rect x="1" y="1" width="598" height="290" rx="18" fill="#05090F"/><rect x="1" y="1" width="598" height="290" rx="18" fill="url(#g)" stroke="#1B3442" stroke-width="2"/>
+<rect x="1" y="26" width="5" height="60" fill="#FF6B8B"/>
+<text x="32" y="52" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" fill="#FF6B8B" letter-spacing="3">CH 04 · VISION</text>
+<text x="32" y="98" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="36" font-weight="800" fill="#F2FAFC" >SurgiTrack AI</text>
+<text x="32" y="138" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#7E99A8" >Surgical data and medical</text><text x="32" y="165" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#7E99A8" >computer vision.</text>
+<g fill="none" stroke="#FF6B8B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M484 58v-18h20M536 40h20v18M556 106v18h-20M504 124h-20v-18"/><circle cx="520" cy="82" r="17"/><circle cx="520" cy="82" r="3"/></g>
+<path d="M32 204H568" stroke="#1B3442"/>
+<circle cx="38" cy="233" r="5" fill="#FF6B8B"/>
+<text x="52" y="238" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#F2FAFC" >EXPLORATION</text>
+<text x="32" y="270" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#7E99A8" >Python · Computer Vision</text></svg>
