@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="assets/hero.svg" alt="Bilal Eljihani, Eljihani Labs. Biomedical Engineering student building software for healthcare." />
+<img width="100%" src="hero.svg" alt="Bilal Eljihani, Eljihani Labs. Biomedical Engineering student building software for healthcare." />
 
 <br/><br/>
 
@@ -9,10 +9,10 @@ and I say clearly what has been tested and what has not.
 
 <br/>
 
-<a href="https://github.com/hackerjacke440/VeinVisionAI"><img width="49%" src="assets/veinvision.svg" alt="VeinVision AI: Android vein-pattern visualization. Source written, not device tested." /></a>
-<img width="49%" src="assets/cardiolab.svg" alt="Cardiology Lab: ECG QRS detection research. Project definition." />
-<img width="49%" src="assets/doselab.svg" alt="DoseLab: medication-calculation learning app. In design." />
-<img width="49%" src="assets/surgitrack.svg" alt="SurgiTrack AI: surgical data and computer vision. Exploration." />
+<a href="https://github.com/hackerjacke440/VeinVisionAI"><img width="49%" src="veinvision.svg" alt="VeinVision AI: Android vein-pattern visualization. Source written, not device tested." /></a>
+<img width="49%" src="cardiolab.svg" alt="Cardiology Lab: ECG QRS detection research. Project definition." />
+<img width="49%" src="doselab.svg" alt="DoseLab: medication-calculation learning app. In design." />
+<img width="49%" src="surgitrack.svg" alt="SurgiTrack AI: surgical data and computer vision. Exploration." />
 
 <br/><br/>
 
@@ -33,4 +33,3 @@ Healthcare management, hospital performance, quality improvement and governance 
 ---
 
 <sub>Research and educational prototypes. None is a medical device or validated for clinical use.</sub>
-
