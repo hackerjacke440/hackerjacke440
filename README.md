@@ -27,7 +27,7 @@
 
 **Bilal Eljihani** · Healthcare Technology & Software Development
 
-I am an Operating Room Nursing student at **Université Mohammed VI des Sciences et de la Santé (UM6SS)**, Morocco, exploring the engineering side of healthcare.
+I am a Biomedical Engineering student at **Université Mohammed VI des Sciences et de la Santé (UM6SS)**, Morocco, exploring the engineering side of healthcare.
 
 My interests include the design of clinical software, medical imaging, biomedical data, artificial intelligence, and healthcare systems.
 
