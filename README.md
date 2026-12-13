@@ -1,218 +1,175 @@
 
 <div align="center">
 
-# BILAL ELJIHANI
-### `@HackerJacke`
-
-**Healthcare × Technology × Research**
-
-Morocco 🇲🇦
-
-Developing software and exploring technological solutions
-for healthcare, clinical practice, and medical research.
+<img src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:07111D,50:102A3A,100:123F46&text=ELJIHANI%20LABS&fontColor=EAFBFF&fontSize=62&fontAlignY=43&desc=HEALTHCARE%20%C3%97%20ENGINEERING%20%C3%97%20INTELLIGENCE&descSize=14&descAlignY=62&stroke=39D6C6&strokeWidth=1" width="100%" />
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-HackerJacke-181717?style=for-the-badge&logo=github)](https://github.com/hackerjacke440)
-[![Research](https://img.shields.io/badge/Focus-Medical%20Research-2563EB?style=for-the-badge&logo=googlescholar&logoColor=white)](https://github.com/hackerjacke440)
-[![Location](https://img.shields.io/badge/Location-Morocco-006233?style=for-the-badge)](https://github.com/hackerjacke440)
+### BILAL ELJIHANI
+`@HackerJacke` · Morocco 🇲🇦
+
+**I explore problems at the intersection of healthcare and technology.**
+
+[PORTFOLIO](#-selected-work) · [RESEARCH](#-research-directions) · [TECH STACK](#-engineering-environment) · [CONTACT](#-connect)
 
 </div>
 
 ---
 
-## `whoami`
+## `01 / IDENTITY`
 
-I'm **Bilal Eljihani**, a healthcare student specializing in
-**Operating Room Nursing (Infirmier du Bloc Opératoire)** at
-Université Mohammed VI des Sciences et de la Santé (UM6SS), Morocco.
+I'm Bilal Eljihani, an Operating Room Nursing student at **Université Mohammed VI des Sciences et de la Santé (UM6SS)**.
 
-My work and interests sit at the intersection of healthcare,
-software engineering, medical technology, and scientific research.
+My interests extend beyond clinical practice into software engineering, medical technology, artificial intelligence, and healthcare systems.
 
-I believe technology should address real clinical problems,
-support healthcare professionals, and contribute to better
-healthcare systems.
+I use this space as an engineering and research workspace: developing prototypes, experimenting with data, and exploring how technology can address real healthcare challenges.
 
-Currently exploring:
+```yaml
+identity:
+  name: Bilal Eljihani
+  alias: HackerJacke
+  location: Morocco
+  background: Operating Room Nursing
+  domains:
+    - Healthcare Technology
+    - Software Engineering
+    - Medical AI
+    - Scientific Research
+  philosophy: "Build with purpose. Validate with evidence."
+```
 
-- Healthcare technology and digital health.
-- Artificial Intelligence in healthcare.
-- Medical imaging and computer vision.
-- Clinical software and healthcare applications.
-- Biomedical signal processing.
-- Hospital performance, quality, and governance.
+## `02 / SELECTED WORK`
 
----
+A selection of projects and technical explorations.
 
-## `featured_projects`
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### 01. DoseLab
+### 01 — DoseLab
 
-**Medication Calculation & Nursing Education**
+**Medication Calculation Platform**
 
-A medication-calculation and nursing-education platform
-designed to support learning and mathematical accuracy
-in common nursing calculations.
+A nursing-education application covering dosage, dilution, concentration, infusion, reconstitution, and mathematical calculations.
 
-- Dosage and volume calculations.
-- Concentration and dilution.
-- Infusion rates.
-- Weight-based calculations and body surface area.
-- Reconstitution and percentage calculations.
-- Independent rule-of-three calculator.
+`PWA` `JavaScript` `Decimal.js` `Vitest`
 
-`Web Development` `PWA` `JavaScript` `Decimal.js` `Vitest`
+**Focus:** Calculation accuracy and educational usability.
 
----
+</td>
+<td width="50%" valign="top">
 
-### 02. VeinVision AI
+### 02 — VeinVision AI
 
-**Experimental Smartphone-Based Vein Visualization**
+**Experimental Medical Technology**
 
-An experimental medical technology project exploring
-smartphone-based vein visualization.
+A smartphone-based vein-visualization prototype exploring computer vision and on-device image processing.
 
-Built around Android development and on-device image processing.
+`Kotlin` `CameraX` `OpenCV` `Android`
 
-- Kotlin and Jetpack Compose.
-- CameraX integration.
-- OpenCV image processing.
-- Exploration of AI-based image segmentation.
-- On-device processing architecture.
+**Focus:** Mobile imaging and AI-assisted visualization.
 
-`Android` `Kotlin` `OpenCV` `CameraX` `Computer Vision`
+[↗ Repository](https://github.com/hackerjacke440/VeinVisionAI)
 
-[Explore Repository](https://github.com/hackerjacke440/VeinVisionAI)
+<sub>Experimental. Not clinically validated.</sub>
 
-*Experimental prototype. Not validated for clinical use.*
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
----
+### 03 — ELJIHANI CARDIOLOGY LAB
 
-### 03. ELJIHANI CARDIOLOGY LAB
+**Biomedical Signal Processing**
 
-**ECG Signal Processing & Analysis**
+An ECG analysis and visualization project exploring electrocardiographic signals and QRS detection.
 
-An educational and research-oriented project focused on
-electrocardiographic signal processing and visualization.
+`Python` `Streamlit` `Plotly` `WFDB`
 
-- ECG signal visualization.
-- MIT-BIH Arrhythmia Database.
-- WFDB-based data workflows.
-- Pan-Tompkins QRS detection exploration.
-- Interactive data visualization.
+**Focus:** Biomedical data and signal processing.
 
-`Python` `Streamlit` `Plotly` `WFDB` `Signal Processing`
+</td>
+<td width="50%" valign="top">
 
----
+### 04 — SurgiTrack AI
 
-### 04. SurgiTrack AI
+**Surgical Data & AI Exploration**
 
-**Surgical Data & Artificial Intelligence Research**
+A research-oriented exploration of surgical workflows, medical data, and computer vision.
 
-An ongoing research-oriented project exploring the
-intersection of surgical workflows, medical data,
-and artificial intelligence.
+`Python` `Medical AI` `Computer Vision`
 
-Areas of exploration:
+**Focus:** Surgical data workflows and research methodology.
 
-- Surgical data organization.
-- Medical computer vision.
-- AI-assisted analysis.
-- Research data workflows.
+</td>
+</tr>
+</table>
 
-`Python` `Medical AI` `Computer Vision` `Research`
+## `03 / RESEARCH DIRECTIONS`
 
----
+| Research domain | Questions I explore |
+|:--|:--|
+| Medical AI | How can AI support clinical workflows? |
+| Digital Health | How can software improve healthcare delivery? |
+| Medical Technology | How can imaging and computer vision support care? |
+| Patient Safety | How can technology support safer clinical systems? |
+| Hospital Governance | How do governance practices influence hospital performance? |
 
-### 05. Healthcare Education Projects
+**Long-term direction:** Healthcare management, hospital performance, quality improvement, and scientific research.
 
-**Digital Tools for Nursing Education**
+## `04 / ENGINEERING ENVIRONMENT`
 
-Additional experiments and applications focused on
-healthcare education and clinical knowledge.
+**Languages**
 
-- QCM Master IBO.
-- Nursing education applications.
-- Healthcare dashboards.
-- Clinical learning tools.
+`Python` `Kotlin` `Go` `JavaScript`
 
-`Python` `JavaScript` `Web Development` `Healthcare`
+**Development**
 
----
+`Android` `Jetpack Compose` `Streamlit` `Node.js`
 
-## `technology_stack`
+**Technical domains**
 
-### Programming Languages
+`OpenCV` `Computer Vision` `Biomedical Signal Processing` `PWA` `Data Visualization`
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+**Research**
 
-### Frameworks & Development
+`Clinical Informatics` `Medical AI` `Healthcare Quality` `Research Methodology`
 
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+## `05 / CURRENT OPERATIONS`
 
-### Research & Technical Interests
+```text
+[ACTIVE]  DoseLab             Medication calculations
+[ACTIVE]  VeinVision AI       Mobile computer vision prototype
+[EXPLORING] ECG LAB           Biomedical signal processing
+[RESEARCH] Hospital Governance & Performance
+[LEARNING] Machine Learning · Software Engineering
+```
 
-`Medical AI` · `Computer Vision` · `ECG Analysis` ·
-`Digital Health` · `Clinical Informatics` ·
-`Healthcare Innovation` · `Hospital Governance`
-
----
-
-## `research_interests`
-
-I'm particularly interested in:
-
-| Domain | Research Direction |
-|---|---|
-| Medical AI | AI applications in clinical environments |
-| Digital Health | Healthcare technology and digital transformation |
-| Medical Technology | Clinical innovation and medical imaging |
-| Patient Safety | Quality improvement and risk prevention |
-| Healthcare Management | Hospital performance and governance |
-
----
-
-## `currently_learning`
-
-- Advanced software engineering.
-- Machine learning and medical AI.
-- Biomedical signal processing.
-- Clinical research methodology.
-- Healthcare quality and hospital governance.
-
----
-
-## `github_activity`
+## `06 / GITHUB ACTIVITY`
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=hackerjacke440&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF)
+<img src="https://github-readme-stats.vercel.app/api?username=hackerjacke440&show_icons=true&hide_border=true&bg_color=07111D&title_color=39D6C6&text_color=D5E5EE&icon_color=39D6C6&rank_icon=github" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hackerjacke440&layout=compact&hide_border=true&bg_color=07111D&title_color=39D6C6&text_color=D5E5EE" width="49%" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hackerjacke440&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=hackerjacke440&bg_color=07111D&color=D5E5EE&line=39D6C6&point=FFFFFF&area=true&hide_border=true" width="100%" />
 
 </div>
 
----
+## `07 / CONNECT`
 
-## `connect`
-
-Interested in healthcare technology, medical AI,
-open-source development, and scientific collaboration.
-
-**Let's build technology that matters.**
+Interested in collaborating on healthcare technology, open-source software, medical AI, and scientific research.
 
 <div align="center">
 
-*Healthcare × Engineering × Research*
+[![GitHub](https://img.shields.io/badge/GitHub-07111D?style=for-the-badge&logo=github&logoColor=39D6C6)](https://github.com/hackerjacke440)
 
-**Bilal Eljihani | HackerJacke**
+<br/>
+
+**BILAL ELJIHANI**
+
+<sub>ELJIHANI LABS · MOROCCO · EST. 2026</sub>
+
+*Build with purpose. Validate with evidence.*
 
 </div>
