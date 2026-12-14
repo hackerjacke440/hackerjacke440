@@ -11,7 +11,7 @@ and I say clearly what has been tested and what has not.
 
 <a href="https://github.com/hackerjacke440/VeinVisionAI"><img width="49%" src="veinvision.svg" alt="VeinVision AI: Android vein-pattern visualization. Source written, not device tested." /></a>
 <img width="49%" src="cardiolab.svg" alt="Cardiology Lab: ECG QRS detection research. Project definition." />
-<img width="49%" src="doselab.svg" alt="DoseLab: medication-calculation learning app. In design." />
+<a href="https://github.com/hackerjacke440/DoseLab"><img width="49%" src="doselab.svg" alt="DoseLab: medication-calculation learning app. In design." />
 <img width="49%" src="surgitrack.svg" alt="SurgiTrack AI: surgical data and computer vision. Exploration." />
 
 <br/><br/>
